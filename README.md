@@ -25,7 +25,7 @@ This hands-on digital forensics project demonstrates the configuration of a Linu
 ## 1. Forensic Environment Configuration
 Configured SANS SIFT Workstation within VMware and verified the operating system, user account, network connectivity, and system configuration.
 Established a shared directory between the Windows host and the SIFT virtual machine to support file transfers.
-![SIFT Environment](screenshots/01-SIFT-and-Shared-Folder-Setup.png)
+![SIFT Environment](Screenshots/01-SIFT-and-Shared-Folder-Setup.png.png)
 
 ## 2. Forensic Workspace and Evidence Organization
 Created a structured workspace to separate evidence, analysis results, screenshots, and reports.
@@ -58,7 +58,7 @@ Commands used:
 - File type: ASCII text
 - Successfully generated a SHA-256 hash.
 Cryptographic hashing provides a baseline for subsequent evidence integrity verification.
-![Workspace and Hashing](Screenshots/02-Forensic-Workspace-and-Hashing.png)
+![Workspace and Hashing](Screenshots/02-Forensic-Workspace-and-Hashing.png.png)
 
 ## 4. Metadata Analysis Using ExifTool
 Used ExifTool to extract metadata from the simulated evidence file.
@@ -76,10 +76,9 @@ Commands used:
 - Word count: 7
 - File modification and access timestamps identified.
 - File permissions successfully extracted.
-
 Metadata analysis helps forensic investigators understand file attributes and establish investigative timelines.
+![ExifTool Metadata Analysis](Screenshots/03-ExifTool-Metadata-Analysis.png.png)
 
-![ExifTool Analysis](screenshots/03-ExifTool-Metadata-Analysis.png)
 
 ## 5. Binary File Analysis Using GNU Strings
 Used GNU Strings to extract readable text from a sample text file and a standard Linux executable.
@@ -94,12 +93,13 @@ Commands used:
 - Identified library references and function names within the Linux executable.
 - Demonstrated basic static binary examination without executing the target binary.
 Strings can assist investigators in identifying embedded text, suspicious URLs, file paths, and other potential indicators during malware analysis.
-![Strings Analysis](screenshots/04-Strings-Binary-Analysis.png)
+![Strings Binary Analysis](Screenshots/04-Strings-Binary-Analysis.png.png)
 
 ## 6. Bidirectional File Sharing Verification
 Created a test file within SIFT and accessed it from the Windows host. Modified the file in Windows and verified the updated contents from SIFT.
 This demonstrated successful bidirectional file sharing between the host and virtual machine.
-![File Sharing Verification](screenshots/05-Bidirectional-File-Sharing.png)
+![Bidirectional File Sharing](Screenshots/05-Bidirectional-File-Sharing.png.png)
+
 
 ## 7. Troubleshooting and Problem Resolution
 During workspace configuration, I encountered the following Linux errors:
