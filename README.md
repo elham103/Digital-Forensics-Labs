@@ -58,7 +58,7 @@ Commands used:
 - File type: ASCII text
 - Successfully generated a SHA-256 hash.
 Cryptographic hashing provides a baseline for subsequent evidence integrity verification.
-![Workspace and Hashing](screenshots/02-Forensic-Workspace-and-Hashing.png)
+![Workspace and Hashing](Screenshots/02-Forensic-Workspace-and-Hashing.png)
 
 ## 4. Metadata Analysis Using ExifTool
 Used ExifTool to extract metadata from the simulated evidence file.
