@@ -2,12 +2,12 @@
 ## Project Overview
 This hands-on digital forensics project demonstrates the configuration of a Linux-based forensic investigation environment using SANS SIFT Workstation.
 
-## Project Objectives
+## Lab Objectives
 - Configure a virtualized digital forensic environment.
 - Establish bidirectional file sharing between Windows and Linux.
 - Develop an organized forensic investigation workspace.
 - Perform Linux-based file and evidence analysis.
-- Generate SHA-256 hashes for evidence integrity verification.
+- Generate SHA-256 hashes to establish an evidence integrity baseline.
 - Extract file metadata using ExifTool.
 - Examine binary files using GNU Strings.
 
