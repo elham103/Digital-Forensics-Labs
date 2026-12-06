@@ -1,6 +1,21 @@
-# Digital Forensics – SANS SIFT Workstation
-## Project Overview
-This hands-on digital forensics project demonstrates the configuration of a Linux-based forensic investigation environment using SANS SIFT Workstation.
+
+
+
+
+
+
+## Troubleshooting and Problem Resolution
+During workspace configuration, I encountered the following Linux errors:
+
+| Error | Resolution |
+|---|---|
+| No such file or directory | Created the missing directories using `mkdir -p`. |
+
+| Too many arguments | Corrected command syntax by executing `cd` and `ls` separately. |
+Verified the corrected directory structure using `pwd` and `ls`.
+
+These exercises strengthened my Linux troubleshooting and command-line skills.
+
 
 ## Lab Objectives
 - Configure a virtualized digital forensic environment.
