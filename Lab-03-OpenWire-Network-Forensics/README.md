@@ -1,4 +1,4 @@
-# Lab 03 – OpenWire Network Forensics
+# Lab 02 – OpenWire Network Forensics
 
 ## Lab Overview
 This hands-on digital forensics lab focuses on network traffic analysis, suspicious network activity, communication protocols, and vulnerability identification using Wireshark.
